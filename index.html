@@ -3,10 +3,16 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Personal Website</title>
+    <title>Vallerie Alexandra Putra</title>
     <meta
       name="description"
-      content="Personal Website"
+      content="Vallerie Alexandra Putra — Computer Science undergraduate at Bina Nusantara University working on NLP, speech, and LLMs."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
+      rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
@@ -14,129 +20,133 @@
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="site-header">
-      <div class="container header-grid">
-        <div class="identity">
-          <img
-            class="avatar"
-            src="assets/test_pfp.jpeg"
-            alt="Portrait"
-            width="220"
-            height="220"
-          />
-        </div>
+    <div class="layout">
+      <!-- ============ SIDEBAR / PROFILE ============ -->
+      <aside class="profile">
+        <img
+          class="avatar"
+          src="assets/pfp.jpeg"
+          alt="Portrait of Vallerie Alexandra Putra"
+          width="180"
+          height="180"
+        />
+        <div class="profile-text">
+        <h1 class="name">Vallerie Alexandra Putra</h1>
+        <p class="role">Computer Science Undergraduate</p>
+        <p class="affil">Bina Nusantara University</p>
 
-        <div class="intro">
-          <p class="kicker">Undergraduate • Aspiring Researcher</p>
-          <h1>Vallerie Alexandra Putra</h1>
-
-          <div class="quick-links" aria-label="Primary links">
-            <a class="chip" href="mailto:vallerie.putra@binus.ac.id">Email</a>
-            <a class="chip" href="https://www.linkedin.com/in/vallerie-alexandra-putra" target="_blank" rel="noopener">LinkedIn</a>
-            <a class="chip" href="https://github.com/valleriee" target="_blank" rel="noopener">GitHub</a>
-            <a class="chip" href="https://drive.google.com/file/d/1NzVUn6Aqc39pIV-jpPTM3U_r6BCn15tX/view?usp=sharing" target="_blank" rel="noopener">CV</a>
-          </div>
-
-          <!-- <nav class="nav" aria-label="Section navigation">
-            <a href="#about">About</a>
-            <a href="#interests">Research</a>
-            <a href="#publications">Publications</a>
-            <a href="#misc">Misc</a>
-          </nav> -->
-        </div>
-      </div>
-    </header>
-
-    <main id="main" class="container">
-      <section id="about" class="card">
-        <h2>About</h2>
-        <p>
-          Hello, I’m <strong>Vallerie Alexandra Putra</strong>, a Computer Science undergraduate student at
-          Bina Nusantara University, Indonesia 👋. 
-        </p>
-        <!-- <p class="muted">
-          ...
-        </p> -->
-      </section>
-
-      <section id="interests" class="card">
-        <h2>Research Interests</h2>
-        <p>
-          I am interested in <strong>NLP</strong>, <strong>Speech Technology</strong>, <strong>Linguistics</strong>, and
-          <strong>LLMs</strong>, particularly in <strong>reasoning</strong>, <strong>interpretability</strong>, and
-          <strong>model trustworthiness</strong>, to support more reliable, responsible, and fair language technologies.
-        </p>
-
-        <!-- <div class="note">
-          <p>
-            <strong>Currently exploring:</strong> ...papers...projects
-          </p>
-        </div> -->
-      </section>
-
-      <section id="publications" class="card">
-        <h2>Publications</h2>
-
-        <ol class="pub-list">
-          <li class="pub">
-            <div class="pub-main">
-              <span class="pub-title">BUINUS at IWSLT: Evaluating the Impact of Data Augmentation and QLoRA-based Fine-Tuning for Maltese to English Speech Translation</span>
-              <span class="pub-venue">Proceedings of the 22nd International Conference on Spoken Language Translation (IWSLT), 2025</span>
-            </div>
-            <div class="pub-meta">
-              <span class="pub-authors">Filbert Aurelian Tjiaranata, Vallerie Alexandra Putra, Eryawan Presma Yulianrifat, and Ikhlasul Akmal Hanif</span>
-              <span class="pub-links">
-                <a href="https://aclanthology.org/2025.iwslt-1.26" target="_blank" rel="noopener">Paper</a>
-                <!-- <span aria-hidden="true">·</span> -->
-                <!-- <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a>
-                <span aria-hidden="true">·</span>
-                <a href="https://github.com/" target="_blank" rel="noopener">Code</a> -->
-              </span>
-            </div>
+        <ul class="links" aria-label="Contact and profiles">
+          <li>
+            <a href="mailto:vallerie.putra@binus.ac.id">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              <span>Email</span>
+            </a>
           </li>
-
-          <li class="pub">
-            <div class="pub-main">
-              <span class="pub-title">Global PIQA: Evaluating Physical Commonsense Reasoning Across 100+ Languages and Cultures</span>
-              <span class="pub-venue">MRL Workshop, 2025</span>
-            </div>
-            <div class="pub-meta">
-              <span class="pub-authors">Tyler A. Chang, Catherine Arnett, Abdelrahman Eldesokey, Abdelrahman Sadallah, Abeer Kashar, Abolade Daud, Abosede Grace Olanihun, ..., Vallerie Alexandra Putra, ..., David Ifeoluwa Adelani</span>
-              <span class="pub-links">
-                <a href="https://arxiv.org/abs/2510.24081" target="_blank" rel="noopener">Paper</a>
-              </span>
-            </div>
+          <li>
+            <a href="https://github.com/valleriee" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+              <span>GitHub</span>
+            </a>
           </li>
-
-          <li class="pub">
-            <div class="pub-main">
-              <span class="pub-title">CommonLID: Re-evaluating State-of- the-Art Language Identification Performance on Web Data</span>
-              <span class="pub-venue">Workshop on Multilingual Data Quality Signals, 2025</span>
-            </div>
-            <div class="pub-meta">
-              <span class="pub-authors">Pedro Ortiz Suarez, Laurie Burchell, Catherine Arnett, Rafael Mosquera-Gómez, Sara Hincapie-Monsalve, ..., Vallerie Alexandra Putra, ..., Sarah Luger</span>
-              <span class="pub-links">
-                <a href="https://www.arxiv.org/abs/2601.18026" target="_blank" rel="noopener">Paper</a>
-              </span>
-            </div>
+          <li>
+            <a href="https://www.linkedin.com/in/vallerie-alexandra-putra" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+              <span>LinkedIn</span>
+            </a>
           </li>
-        </ol>
-      </section>
-
-      <section id="misc" class="card">
-        <h2>Miscellaneous</h2>
-        <ul class="nice-list">
-          <li>I have a poodle named Bruno 🐶</li>
-          <li>I love cooking and exploring recipes 👩‍🍳</li>
-          <li>Bad at photography 🥲</li>
+          <li>
+            <a href="https://drive.google.com/file/d/1wgQ2sLpAQTrAyH_JCVvGNFm__2iJ4Lxr/view?usp=sharing" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l4 4v16H6z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.8"/></svg>
+              <span>CV</span>
+            </a>
+          </li>
         </ul>
-      </section>
+        </div>
+      </aside>
 
-      <footer class="footer">
-        <p class="muted">
-          Last updated: <time datetime="2026-02-13">February 13, 2026</time>
-        </p>
-      </footer>
-    </main>
+      <!-- ============ MAIN CONTENT ============ -->
+      <main id="main" class="content">
+        <section id="about">
+          <h2>About</h2>
+          <p>
+            Hi! I’m <strong>Vallerie</strong>, a final-year Computer Science undergraduate at
+            Bina Nusantara University, Indonesia.
+          </p>
+          <p>
+            My research interests lie in <strong>Computational Biology</strong> and
+            <strong>Natural Language Processing</strong>, particularly <em>AI for Cancer Biology</em>,
+            <em>Clinical NLP</em>, and <em>Multimodal LLMs</em>.
+            Previously, I worked on <strong>AI Safety</strong> and <strong>Evaluation</strong>.
+          </p>
+          <!-- Optional highlight box, e.g. for grad school applications:
+          <p class="callout">I am applying to PhD programs starting Fall 20XX.</p>
+          -->
+        </section>
+
+        <section id="news">
+          <h2>News</h2>
+          <!-- Newest first. Items after the first 5 are hidden behind "Show more". -->
+          <ul class="news">
+            <li><time>Oct 2026</time><span>Visited MBZUAI for the UGRIP Campus Visit.</span></li>
+            <li><time>Jun 2026</time><span>Our project won the People’s Choice Award at UGRIP!</span></li>
+            <li><time>Jun 2026</time><span>Started the Undergraduate Research Internship Program (UGRIP) at MBZUAI.</span></li>
+          </ul>
+          <button class="more" type="button" hidden>Show more</button>
+        </section>
+
+        <section id="publications">
+          <h2>Publications</h2>
+          <ol class="pubs">
+            <li>
+              <p class="pub-title">Selective Transfer through Sequence Distillation: From Benchmark Knowledge to Backdoor Behaviour</p>
+              <p class="pub-authors">Jonibek Mansurov, Sholpan Bolatzhanova, Filbert Aurelian Tjiaranata, <span class="me">Vallerie Alexandra Putra</span>, Alham Fikri Aji</p>
+              <p class="pub-venue">Preprint</p>
+              <p class="pub-links"><a href="https://arxiv.org/pdf/2610.26311" target="_blank" rel="noopener">Paper</a></p>
+            </li>
+            <li>
+              <p class="pub-title">Sci-Rho: A Multilingual Visually-Grounded Symbolic Benchmark for STEM Problems</p>
+              <p class="pub-authors">Muhammad Falensi Azmi, Ikhlasul Akmal Hanif, <span class="me">Vallerie Alexandra Putra</span>, Adi Yeltay, Abdullah Mubarak, Fajri Koto</p>
+              <p class="pub-venue">Preprint</p>
+              <p class="pub-links"><a href="https://arxiv.org/pdf/2606.08034" target="_blank" rel="noopener">Paper</a></p>
+            </li>
+            <li>
+              <p class="pub-title">BUINUS at IWSLT: Evaluating the Impact of Data Augmentation and QLoRA-based Fine-Tuning for Maltese to English Speech Translation</p>
+              <p class="pub-authors">Filbert Aurelian Tjiaranata, <span class="me">Vallerie Alexandra Putra</span>, Eryawan Presma Yulianrifat, Ikhlasul Akmal Hanif</p>
+              <p class="pub-venue">International Conference on Spoken Language Translation (IWSLT), 2025</p>
+              <p class="pub-links"><a href="https://aclanthology.org/2025.iwslt-1.26.pdf" target="_blank" rel="noopener">Paper</a></p>
+            </li>
+          </ol>
+        </section>
+
+        <section id="misc">
+          <h2>Miscellaneous</h2>
+          <ul class="misc">
+            <li>I have a poodle named Bruno 🐶</li>
+            <li>I try to read 7+ (physical) books a year, both fiction and non-fiction. Add me as a friend on <a href="https://www.goodreads.com/user/show/200763461-vallerie-alexandra" target="_blank" rel="noopener">Goodreads</a>! 📚</li>
+          </ul>
+        </section>
+
+        <footer class="footer">
+          Last updated: <time id="updated" datetime="2026-12-12">December 12, 2026</time>
+        </footer>
+      </main>
+    </div>
+
+    <script>
+      // "Show more" for news: show first 5, hide the rest.
+      (function () {
+        var items = document.querySelectorAll(".news li");
+        var btn = document.querySelector(".more");
+        var LIMIT = 5;
+        if (items.length <= LIMIT) return;
+        for (var i = LIMIT; i < items.length; i++) items[i].hidden = true;
+        btn.hidden = false;
+        btn.addEventListener("click", function () {
+          var expand = btn.textContent === "Show more";
+          for (var i = LIMIT; i < items.length; i++) items[i].hidden = !expand;
+          btn.textContent = expand ? "Show less" : "Show more";
+        });
+      })();
+    </script>
   </body>
 </html>
